@@ -1,0 +1,307 @@
+---
+import '../styles/global.css';
+
+const drops = [
+  {
+    badge: 'DROP 001',
+    name: 'Midnight Oversized Hoodie',
+    desc: 'Heavy 400gsm fleece. Washed black. Dropped once, never restocked.',
+    price: '$98',
+    tag: 'SOLD OUT',
+    tagColor: '#C9A84C',
+  },
+  {
+    badge: 'DROP 002',
+    name: 'Porfa Signature Tee',
+    desc: 'Super-weight 280gsm. Boxy cut. Cream on black. Limited to 50 units.',
+    price: '$52',
+    tag: 'LIVE NOW',
+    tagColor: '#ffffff',
+  },
+  {
+    badge: 'DROP 003',
+    name: 'Gold Label Cargo',
+    desc: 'Relaxed fit. Six-pocket utility pant. Gold chain hardware. Coming soon.',
+    price: '$145',
+    tag: 'COMING SOON',
+    tagColor: '#555555',
+  },
+];
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Porfa The Brand — luxury streetwear. Limited drops, elevated cuts." />
+    <meta property="og:title" content="Porfa The Brand" />
+    <meta property="og:description" content="Limited. Elevated. Yours." />
+    <title>PORFA THE BRAND</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+
+  <body class="grain">
+
+    <!-- ══ NAV ══ -->
+    <nav class="nav-blur fixed top-0 left-0 right-0 z-50 border-b border-[#1a1a1a]">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+        <a href="/" class="font-display text-2xl tracking-widest text-[#F0EAD6]">
+          PORFA<span class="text-[#C9A84C]">.</span>
+        </a>
+        <div class="hidden md:flex items-center gap-10 text-xs text-[#888] font-medium tracking-[0.18em] uppercase">
+          <a href="#drop" class="hover:text-[#C9A84C] transition-colors">Drop</a>
+          <a href="#about" class="hover:text-[#C9A84C] transition-colors">About</a>
+          <a href="https://porfavorthebrand.com" target="_blank" class="hover:text-[#C9A84C] transition-colors">Shop</a>
+        </div>
+        <a href="https://porfavorthebrand.com" target="_blank" class="btn-gold text-xs">
+          SHOP NOW
+        </a>
+      </div>
+    </nav>
+
+    <!-- ══ HERO ══ -->
+    <section id="hero" class="relative min-h-screen flex items-center overflow-hidden bg-[#080808]">
+      <!-- Background radial glow -->
+      <div class="absolute inset-0 pointer-events-none">
+        <div class="absolute top-1/2 right-1/4 -translate-y-1/2 w-[600px] h-[600px] rounded-full bg-[#C9A84C]/[0.03] blur-[120px]"></div>
+        <div class="absolute top-1/3 left-1/4 w-[400px] h-[400px] rounded-full bg-[#C9A84C]/[0.02] blur-[100px]"></div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-6 pt-24 pb-16 w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+
+        <!-- Left: Brand copy -->
+        <div class="order-2 md:order-1">
+          <p class="text-xs tracking-[0.3em] text-[#C9A84C] uppercase mb-6">— Est. 2024 · Limited Drops</p>
+          <h1 class="font-display leading-none text-[#F0EAD6]">
+            <span class="block text-[clamp(4.5rem,10vw,9rem)]">PORFA</span>
+            <span class="block text-[clamp(4.5rem,10vw,9rem)] text-[#C9A84C]">THE</span>
+            <span class="block text-[clamp(4.5rem,10vw,9rem)]">BRAND</span>
+          </h1>
+          <div class="gold-line mt-6"></div>
+          <p class="text-sm text-[#888] tracking-[0.2em] uppercase mb-10 max-w-sm leading-relaxed">
+            Elevated streetwear for those who move different.<br />
+            Every piece is limited. Every drop is intentional.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <a href="#drop" class="btn-gold">VIEW LATEST DROP</a>
+            <a href="https://porfavorthebrand.com" target="_blank" class="btn-outline">SHOP ALL</a>
+          </div>
+        </div>
+
+        <!-- Right: 3D floating product mockup -->
+        <div class="order-1 md:order-2 flex justify-center items-center" id="product-wrapper">
+          <div id="product-img" class="product-float relative" style="width: min(380px, 90vw);">
+            <!-- Product placeholder card — swap this div for a real <img> when you have merch photos -->
+            <div class="relative bg-[#111] border border-[#2a2a2a] rounded-sm overflow-hidden" style="aspect-ratio: 3/4;">
+              <!-- Inner glow -->
+              <div class="absolute inset-0 bg-gradient-to-br from-[#1a1a1a] via-[#111] to-[#0a0a0a]"></div>
+              <!-- Gold accent lines -->
+              <div class="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-[#C9A84C]/60 to-transparent"></div>
+              <div class="absolute bottom-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-[#C9A84C]/30 to-transparent"></div>
+              <div class="absolute top-0 left-0 h-full w-[1px] bg-gradient-to-b from-transparent via-[#C9A84C]/40 to-transparent"></div>
+              <!-- Center content -->
+              <div class="absolute inset-0 flex flex-col items-center justify-center gap-4 p-8">
+                <!-- Abstract hoodie shape in CSS -->
+                <div class="relative">
+                  <!-- Hood -->
+                  <div class="absolute -top-8 left-1/2 -translate-x-1/2 w-16 h-10 bg-[#1e1e1e] border border-[#333] rounded-t-full"></div>
+                  <!-- Body -->
+                  <div class="relative w-40 h-44 bg-[#1a1a1a] border border-[#2d2d2d] rounded-sm flex items-center justify-center">
+                    <!-- Kangaroo pocket -->
+                    <div class="absolute bottom-4 left-1/2 -translate-x-1/2 w-20 h-10 bg-[#141414] border border-[#272727] rounded-sm"></div>
+                    <!-- PORFA text on chest -->
+                    <span class="font-display text-3xl text-[#C9A84C] tracking-widest relative z-10 -mt-4">PORFA</span>
+                  </div>
+                  <!-- Left sleeve -->
+                  <div class="absolute top-4 -left-10 w-10 h-28 bg-[#1a1a1a] border border-[#2d2d2d] rounded-sm -rotate-3"></div>
+                  <!-- Right sleeve -->
+                  <div class="absolute top-4 -right-10 w-10 h-28 bg-[#1a1a1a] border border-[#2d2d2d] rounded-sm rotate-3"></div>
+                </div>
+                <!-- Caption -->
+                <div class="text-center mt-2">
+                  <p class="text-[10px] tracking-[0.25em] text-[#555] uppercase">Swap with your merch photo</p>
+                </div>
+              </div>
+              <!-- Drop badge -->
+              <div class="absolute top-4 right-4 bg-[#C9A84C] px-2 py-1">
+                <span class="font-display text-[10px] text-[#080808] tracking-widest">DROP 002</span>
+              </div>
+            </div>
+            <!-- Ground shadow -->
+            <div class="mt-4 mx-8 h-4 bg-[#C9A84C]/10 blur-xl rounded-full"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll arrow -->
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2">
+        <span class="text-[10px] tracking-[0.3em] text-[#444] uppercase">Scroll</span>
+        <div class="scroll-arrow">
+          <svg width="16" height="20" viewBox="0 0 16 20" fill="none">
+            <path d="M8 0v16M1 9l7 7 7-7" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ MARQUEE STRIP ══ -->
+    <div class="bg-[#C9A84C] py-3 overflow-hidden">
+      <div class="marquee-track flex gap-12 whitespace-nowrap" style="animation: marquee 18s linear infinite;">
+        {Array(6).fill(null).map(() => (
+          <span class="font-display text-sm tracking-[0.2em] text-[#080808] flex-shrink-0">
+            PORFA THE BRAND &nbsp;·&nbsp; LIMITED DROPS &nbsp;·&nbsp; ELEVATED STREETWEAR &nbsp;·&nbsp; NO RESTOCK &nbsp;·&nbsp;
+          </span>
+        ))}
+      </div>
+    </div>
+    <style>
+      @keyframes marquee {
+        from { transform: translateX(0); }
+        to { transform: translateX(-50%); }
+      }
+      .marquee-track { width: max-content; }
+    </style>
+
+    <!-- ══ FEATURED DROP ══ -->
+    <section id="drop" class="bg-[#0d0d0d] py-24 px-6">
+      <div class="max-w-7xl mx-auto">
+        <div class="mb-16">
+          <p class="text-xs tracking-[0.3em] text-[#C9A84C] uppercase mb-3">— What We're Running</p>
+          <h2 class="font-display text-[clamp(3rem,7vw,6rem)] text-[#F0EAD6] leading-none">LATEST<br /><span class="text-[#C9A84C]">DROP</span></h2>
+          <div class="gold-line"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {drops.map((item) => (
+            <div class="drop-card p-6 flex flex-col gap-4">
+              <!-- Product image area -->
+              <div class="bg-[#0a0a0a] border border-[#1e1e1e] aspect-square flex items-center justify-center relative overflow-hidden">
+                <span class="font-display text-6xl text-[#1e1e1e] tracking-widest">PORFA</span>
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-transparent to-transparent"></div>
+              </div>
+              <!-- Card info -->
+              <div class="flex items-center justify-between">
+                <span class="text-[10px] tracking-[0.25em] text-[#555] uppercase">{item.badge}</span>
+                <span class="text-[10px] tracking-[0.2em] uppercase font-semibold" style={`color: ${item.tagColor}`}>{item.tag}</span>
+              </div>
+              <h3 class="font-display text-2xl text-[#F0EAD6] leading-tight">{item.name}</h3>
+              <p class="text-xs text-[#666] leading-relaxed">{item.desc}</p>
+              <div class="flex items-center justify-between mt-auto pt-4 border-t border-[#1e1e1e]">
+                <span class="font-display text-2xl text-[#C9A84C]">{item.price}</span>
+                <a href="https://porfavorthebrand.com" target="_blank" class="text-xs text-[#F0EAD6] tracking-[0.15em] uppercase hover:text-[#C9A84C] transition-colors">
+                  SHOP DROP →
+                </a>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ ABOUT STRIP ══ -->
+    <section id="about" class="bg-[#080808] py-24 px-6 border-y border-[#181818]">
+      <div class="max-w-4xl mx-auto text-center">
+        <p class="text-xs tracking-[0.3em] text-[#C9A84C] uppercase mb-6">— The Philosophy</p>
+        <h2 class="font-display text-[clamp(2.5rem,6vw,5rem)] text-[#F0EAD6] leading-tight mb-8">
+          WE DON'T DO<br /><span class="text-[#C9A84C]">RERUNS.</span>
+        </h2>
+        <p class="text-sm text-[#666] leading-relaxed max-w-xl mx-auto tracking-wide">
+          Every piece from Porfa is designed once, made once, and gone forever.
+          No mass production. No resupply. Just quality garments for people who
+          actually give a damn about what they wear.
+        </p>
+      </div>
+    </section>
+
+    <!-- ══ CTA BANNER ══ -->
+    <section class="bg-[#0a0a0a] py-32 px-6 text-center relative overflow-hidden">
+      <div class="absolute inset-0 pointer-events-none">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[400px] rounded-full bg-[#C9A84C]/[0.04] blur-[100px]"></div>
+      </div>
+      <div class="relative max-w-4xl mx-auto">
+        <h2 class="font-display text-[clamp(3rem,9vw,8rem)] text-[#F0EAD6] leading-none mb-4">
+          LIMITED.<br /><span class="text-[#C9A84C]">ELEVATED.</span><br />YOURS.
+        </h2>
+        <p class="text-xs tracking-[0.3em] text-[#555] uppercase mb-12 italic">
+          Before it sells out. Again.
+        </p>
+        <a href="https://porfavorthebrand.com" target="_blank" class="btn-gold text-sm px-12 py-5">
+          SHOP THE DROP NOW
+        </a>
+      </div>
+    </section>
+
+    <!-- ══ FOOTER ══ -->
+    <footer class="bg-[#080808] border-t border-[#181818] py-10 px-6">
+      <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+        <span class="font-display text-xl tracking-widest text-[#F0EAD6]">PORFA<span class="text-[#C9A84C]">.</span></span>
+        <p class="text-xs text-[#444] tracking-widest uppercase">© 2024 Porfa The Brand. All Rights Reserved.</p>
+        <a href="https://instagram.com/porfavorthebrand" target="_blank" aria-label="Instagram"
+           class="text-[#555] hover:text-[#C9A84C] transition-colors">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/>
+          </svg>
+        </a>
+      </div>
+    </footer>
+
+    <!-- ══ PARALLAX JS ══ -->
+    <script>
+      const hero = document.getElementById('hero') as HTMLElement;
+      const productImg = document.getElementById('product-img') as HTMLElement;
+
+      if (hero && productImg) {
+        let animFrame: number;
+        let floatY = 0;
+        let floatDir = -1;
+        let mouseX = 0;
+        let mouseY = 0;
+        let targetX = 0;
+        let targetY = 0;
+        let isHovering = false;
+
+        // Track float position via JS so parallax can layer on top
+        let startTime = performance.now();
+
+        function getFloatY(t: number) {
+          return Math.sin(t / 3200 * Math.PI * 2) * -20;
+        }
+
+        function animate() {
+          const elapsed = performance.now() - startTime;
+          floatY = getFloatY(elapsed);
+
+          // Smooth lerp toward mouse target
+          targetX += (mouseX - targetX) * 0.06;
+          targetY += (mouseY - targetY) * 0.06;
+
+          const rx = isHovering ? 8 - targetY * 10 : 8;
+          const ry = isHovering ? -12 + targetX * 10 : -12;
+
+          productImg.style.transform =
+            `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(${floatY}px)`;
+
+          animFrame = requestAnimationFrame(animate);
+        }
+
+        hero.addEventListener('mousemove', (e) => {
+          const { left, top, width, height } = hero.getBoundingClientRect();
+          mouseX = (e.clientX - left) / width - 0.5;
+          mouseY = (e.clientY - top) / height - 0.5;
+          isHovering = true;
+        });
+
+        hero.addEventListener('mouseleave', () => {
+          isHovering = false;
+          mouseX = 0;
+          mouseY = 0;
+        });
+
+        animate();
+      }
+    </script>
+
+  </body>
+</html>
